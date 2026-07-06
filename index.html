@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="卢叙燃的个人风采展示页：认真生活、持续成长、机器人实践与积极向上的生活记录。">
+  <title>卢叙燃 | 这一路，我在认真生活</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="回到首页">
+      <span class="brand-mark">LX</span>
+      <span>卢叙燃</span>
+    </a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#story">我的故事</a>
+      <a href="#highlights">高光经历</a>
+      <a href="#life">生活记录</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Lu Xuran / Robotics / Life Record</p>
+        <h1>这一路，<br>我在认真生活。</h1>
+        <p class="hero-lead">
+          我是卢叙燃，深圳大学控制科学与工程硕士研究生。喜欢机器人，也喜欢把每一天过得更有力量一点。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#story">看看我的故事</a>
+          <a class="button secondary" href="https://rechardluxry.github.io/" target="_blank" rel="noopener">科研主页</a>
+        </div>
+        <div class="douyin-card" id="douyin">
+          <span>抖音生活记录</span>
+          <strong>98120706666</strong>
+          <button type="button" data-copy="98120706666">复制抖音号</button>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <img src="assets/images/luxuran-photo.jpg" alt="卢叙燃个人照片">
+        <div class="photo-caption">
+          <span>认真、热爱、向前</span>
+          <small>Still becoming better.</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="story" class="section-pad story">
+      <div class="section-heading reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>我想成为一个可靠、真诚、不断向上的人。</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <h3>我在学习机器人</h3>
+          <p>从 `ROS 2/Nav2`、`Fast-LIO2`、`SLAM` 到足式机器人强化学习控制，我关注算法能不能真正落到机器人的实机系统里。</p>
+        </article>
+        <article class="story-card reveal">
+          <h3>我也在记录生活</h3>
+          <p>学习、项目、运动、校园、路上的风景和一些努力后的瞬间，都是我积极生活的证据。</p>
+        </article>
+        <article class="story-card reveal">
+          <h3>我相信长期主义</h3>
+          <p>很多事情不是一眼惊艳，而是每天多做一点、多想一点、多坚持一点，慢慢长成更好的自己。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad values">
+      <div class="section-heading reveal">
+        <p class="eyebrow">What I Value</p>
+        <h2>那些我希望被看见的品质</h2>
+      </div>
+      <div class="value-list">
+        <div class="value-card reveal">
+          <span>01</span>
+          <h3>自律</h3>
+          <p>把长期目标拆成每天能做的事，认真执行，也认真复盘。</p>
+        </div>
+        <div class="value-card reveal">
+          <span>02</span>
+          <h3>好奇</h3>
+          <p>愿意追问系统背后的原理，也愿意从一次次调试里找到答案。</p>
+        </div>
+        <div class="value-card reveal">
+          <span>03</span>
+          <h3>热爱</h3>
+          <p>热爱技术，也热爱生活。好的状态不是紧绷，而是持续有光。</p>
+        </div>
+        <div class="value-card reveal">
+          <span>04</span>
+          <h3>可靠</h3>
+          <p>关键任务里愿意承担、沟通、交付，把事情尽力做到更稳。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="highlights" class="section-pad highlights">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Highlights</p>
+        <h2>努力留下的几个高光瞬间</h2>
+      </div>
+      <div class="highlight-list">
+        <article class="highlight-card reveal">
+          <div class="highlight-kicker">Robotics System</div>
+          <h3>Unitree B2 四足机器人导航与 OpenClaw 具身控制系统集成</h3>
+          <p>参与 `Unitree B2 + Jetson AGX Orin + Piper` 平台集成，打通底盘、传感器、定位、导航和上层任务调用链路。</p>
+          <ul>
+            <li>`MID360/D435 + Fast-LIO2 + Nav2` 自主导航链路</li>
+            <li>`Unitree SDK2` 通信、IMU 与 `/cmd_vel` 桥接</li>
+            <li>`3D-BBS` 自动重定位与 `PointCloud2` 点云桥接</li>
+          </ul>
+        </article>
+        <article class="highlight-card reveal">
+          <div class="highlight-kicker">Legged RL</div>
+          <h3>小 Pi 双足机器人 AMP 强化学习与 Sim2Sim 验证</h3>
+          <p>在高擎机电实习期间，适配 `AMP_for_hardware`、`Legged Gym` 与 `RSL-RL`，跑通双足机器人模仿学习链路。</p>
+          <ul>
+            <li>统一 12 自由度关节映射和 `AMP` 观测格式</li>
+            <li>修正观测索引、坐标转换、左右腿映射和 `NaN` 发散问题</li>
+            <li>完成 `Isaac Gym` 到 `MuJoCo` 的 `Sim2Sim` 验证</li>
+          </ul>
+        </article>
+        <article class="highlight-card reveal">
+          <div class="highlight-kicker">Research</div>
+          <h3>MPC-SECBF 语义动态避障研究</h3>
+          <p>关注机器人在社会动态环境中的安全避障，将障碍物类别和交互上下文引入安全边界建模。</p>
+          <ul>
+            <li>构建 `SEESM` 语义安全度量</li>
+            <li>嵌入全局运动基元碰撞检测和局部 `MPC-SECBF` 安全约束</li>
+            <li>强调安全、可行性和实时性的平衡</li>
+          </ul>
+        </article>
+        <article class="highlight-card reveal">
+          <div class="highlight-kicker">Hands-on Projects</div>
+          <h3>ROS 智慧物流小车与无人智能小车项目</h3>
+          <p>本科阶段完成多项移动机器人实车项目，覆盖建图、导航、二维码任务解析、机械臂夹取和系统联调。</p>
+          <ul>
+            <li>`SLAM` 建图与 `Navigation` 参数调试</li>
+            <li>`DWA/TEB` 局部规划和自主多点导航</li>
+            <li>`STM32`、树莓派、ROS 驱动板与视觉识别模块联调</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad honors">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Growth & Honors</p>
+        <h2>成长不是一张奖状，但奖状记录了努力。</h2>
+      </div>
+      <div class="honor-grid">
+        <div class="honor-card reveal">深圳大学 2025 级硕士研究生学业奖学金特等奖</div>
+        <div class="honor-card reveal">深蓝学院《足式机器人运动控制》第一期优秀学员</div>
+        <div class="honor-card reveal">第 18 届全国大学生智能汽车竞赛讯飞智慧农业组分赛区三等奖</div>
+        <div class="honor-card reveal">第 14 届蓝桥杯广东赛区单片机设计与开发大学组三等奖</div>
+        <div class="honor-card reveal">全国大学生数学建模竞赛广东省分赛三等奖</div>
+        <div class="honor-card reveal">NVIDIA 深度学习基础证书 / Datawhale AI 夏令营优秀学习者</div>
+      </div>
+    </section>
+
+    <section id="life" class="section-pad life">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Life Record</p>
+        <h2>生活不是简历，是一路认真向前的证据。</h2>
+        <p>后续这里会放真实照片、动图或视频截图。现在先保留干净的展示位，不用假素材冒充真实生活。</p>
+      </div>
+      <div class="media-grid">
+        <div class="media-placeholder reveal">
+          <span>Life</span>
+          <strong>生活瞬间</strong>
+          <p>校园、路上、运动、日常记录</p>
+        </div>
+        <div class="media-placeholder reveal">
+          <span>Robot</span>
+          <strong>项目现场</strong>
+          <p>机器人调试、仿真、实机测试</p>
+        </div>
+        <div class="media-placeholder reveal">
+          <span>Video</span>
+          <strong>视频截图</strong>
+          <p>来自未来补充的真实片段</p>
+        </div>
+      </div>
+      <div class="life-cta reveal">
+        <div>
+          <p class="eyebrow">Douyin</p>
+          <h3>抖音号：98120706666</h3>
+          <p>那里记录了更多积极生活的片段。当前页面不抓取、不嵌入抖音内容，只保留入口。</p>
+        </div>
+        <button type="button" class="button primary" data-copy="98120706666">复制抖音号</button>
+      </div>
+    </section>
+
+    <section id="contact" class="closing section-pad">
+      <p class="eyebrow">Keep Going</p>
+      <h2>我还在路上，<br>但我一直认真向前。</h2>
+      <p>愿我始终保持热爱、好奇和行动力，也愿看到这里的人，能感受到一个真实而向上的我。</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 卢叙燃</span>
+    <a href="#top">回到顶部</a>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite">已复制抖音号</div>
+  <script src="assets/main.js"></script>
+</body>
+</html>
